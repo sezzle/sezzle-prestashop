@@ -5,4 +5,5 @@ include:
       - '.compile/php.yml'
 
 variables:
+  OP_VAULT_CHECK_ENABLED: "true"
   JIRA_PROJECT_NAME: "MERCHANT"
